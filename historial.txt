@@ -1,0 +1,5 @@
+def guardar_historial():
+    with open("historial.txt", "a") as f:
+        for p in pedido:
+            total = p["precio"] * p["cantidad"]
+            f.write(f"{p['producto']} - {p['cantidad']} - {p['precio']} - {total}\n")
